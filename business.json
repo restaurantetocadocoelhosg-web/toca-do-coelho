@@ -46,7 +46,7 @@
     "holidays": "Funcionamento normal (segue o padrão de sábado/domingo: 11h-16h), EXCETO Natal (25/12) e Ano Novo (01/01) que ficam FECHADOS — confirmado pelo dono em 24/07/2026. Já cadastrado no Google Business Profile."
   },
   "prices": {
-    "weekdayMonToFri": "R$ 64,99/kg",
+    "weekdayMonToFri": "R$ 69,99/kg",
     "weekendAndHolidays": "R$ 89,99/kg",
     "lastConfirmed": "2026-07-22",
     "note": "Preço corrigido no bot do WhatsApp em 22/07/2026 e replicado no site em 24/07/2026. ANTES disso o site tinha uma estrutura de 3 faixas desatualizada (59,99 / 74,99 / 89,99) — não usar esses valores antigos em nenhum lugar."
